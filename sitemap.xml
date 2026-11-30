@@ -4,258 +4,306 @@
     <loc>https://or3l-lab.github.io/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/cv.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/cv.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/cv.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/cv.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/cv.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/cv.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/cv.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/cv.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/parcours.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/parcours.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/journey.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/parcours.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/journey.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/parcours.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/journey.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/parcours.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/competences.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/competences.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/skills.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/competences.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/skills.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/competences.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/skills.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/competences.html"/>
   </url>
   <!-- retro:start -->
   <url>
     <loc>https://or3l-lab.github.io/competences/retro-ingenierie-industrielle.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/competences/retro-ingenierie-industrielle.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/skills/industrial-reverse-engineering.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/competences/retro-ingenierie-industrielle.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/skills/industrial-reverse-engineering.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/competences/retro-ingenierie-industrielle.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/skills/industrial-reverse-engineering.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/competences/retro-ingenierie-industrielle.html"/>
   </url>
   <!-- retro:end -->
   <url>
     <loc>https://or3l-lab.github.io/projets.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/projects.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets.html"/>
   </url>
   <!-- bi:start -->
   <url>
     <loc>https://or3l-lab.github.io/projets/kpi-usine-power-bi.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/kpi-usine-power-bi.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/factory-kpi-power-bi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/kpi-usine-power-bi.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/projects/factory-kpi-power-bi.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/kpi-usine-power-bi.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/factory-kpi-power-bi.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/kpi-usine-power-bi.html"/>
   </url>
   <!-- bi:end -->
   <url>
     <loc>https://or3l-lab.github.io/projets/amelioration-continue-dmaic.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/amelioration-continue-dmaic.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/continuous-improvement-dmaic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/amelioration-continue-dmaic.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/projects/continuous-improvement-dmaic.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/amelioration-continue-dmaic.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/continuous-improvement-dmaic.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/amelioration-continue-dmaic.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/projets/equipe-agents-ia.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/equipe-agents-ia.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/ai-agent-team.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/equipe-agents-ia.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/projects/ai-agent-team.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/equipe-agents-ia.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/ai-agent-team.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/equipe-agents-ia.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/projets/assistante-ia-locale.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/assistante-ia-locale.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/local-ai-assistant.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/assistante-ia-locale.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/projects/local-ai-assistant.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/assistante-ia-locale.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/local-ai-assistant.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/assistante-ia-locale.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/projets/supervision-risque-arret.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/supervision-risque-arret.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/downtime-risk-monitoring.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/supervision-risque-arret.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/projects/downtime-risk-monitoring.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/supervision-risque-arret.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/downtime-risk-monitoring.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/supervision-risque-arret.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/projets/gmao-sur-mesure.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/gmao-sur-mesure.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/custom-cmms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/gmao-sur-mesure.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/projects/custom-cmms.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/gmao-sur-mesure.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/custom-cmms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/gmao-sur-mesure.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/projets/came-electronique.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/came-electronique.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/electronic-cam.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/came-electronique.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/projects/electronic-cam.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/came-electronique.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/electronic-cam.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/came-electronique.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/projets/mises-en-service-internationales.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/mises-en-service-internationales.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/international-commissioning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/mises-en-service-internationales.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/projects/international-commissioning.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/mises-en-service-internationales.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/international-commissioning.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/mises-en-service-internationales.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/projets/portail-industriel.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/portail-industriel.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/industrial-portal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/portail-industriel.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/projects/industrial-portal.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/portail-industriel.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/industrial-portal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/portail-industriel.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/projets/migration-sans-interruption.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/migration-sans-interruption.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/zero-downtime-migration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/migration-sans-interruption.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/projects/zero-downtime-migration.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/migration-sans-interruption.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/zero-downtime-migration.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/migration-sans-interruption.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/projets/digitalisation-atelier.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/digitalisation-atelier.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/shop-floor-digitalisation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/digitalisation-atelier.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/projects/shop-floor-digitalisation.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/projets/digitalisation-atelier.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/projects/shop-floor-digitalisation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/projets/digitalisation-atelier.html"/>
   </url>
   <!-- articles:start -->
   <url>
     <loc>https://or3l-lab.github.io/articles.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/articles.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/articles/souverainete-numerique-plan-b.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles/souverainete-numerique-plan-b.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles/souverainete-numerique-plan-b.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles/souverainete-numerique-plan-b.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/articles/retroaction-agents-ia.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles/retroaction-agents-ia.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles/retroaction-agents-ia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles/retroaction-agents-ia.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/articles/retro-ingenierie-industrielle.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles/retro-ingenierie-industrielle.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles/retro-ingenierie-industrielle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles/retro-ingenierie-industrielle.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/articles/donnees-fiables-avant-ia.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles/donnees-fiables-avant-ia.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles/donnees-fiables-avant-ia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles/donnees-fiables-avant-ia.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/articles/deep-learning-experience-industrielle.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles/deep-learning-experience-industrielle.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles/deep-learning-experience-industrielle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles/deep-learning-experience-industrielle.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/articles/capter-fiabiliser-decider.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles/capter-fiabiliser-decider.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles/capter-fiabiliser-decider.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles/capter-fiabiliser-decider.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/articles/souverainete-numerique-plan-b.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles/souverainete-numerique-plan-b.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles/souverainete-numerique-plan-b.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles/souverainete-numerique-plan-b.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/articles/retroaction-agents-ia.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles/retroaction-agents-ia.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles/retroaction-agents-ia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles/retroaction-agents-ia.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/articles/retro-ingenierie-industrielle.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles/retro-ingenierie-industrielle.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles/retro-ingenierie-industrielle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles/retro-ingenierie-industrielle.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/articles/donnees-fiables-avant-ia.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles/donnees-fiables-avant-ia.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles/donnees-fiables-avant-ia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles/donnees-fiables-avant-ia.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/articles/deep-learning-experience-industrielle.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles/deep-learning-experience-industrielle.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles/deep-learning-experience-industrielle.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles/deep-learning-experience-industrielle.html"/>
   </url>
   <url>
     <loc>https://or3l-lab.github.io/en/articles/capter-fiabiliser-decider.html</loc>
     <lastmod>2026-11-23</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://or3l-lab.github.io/articles/capter-fiabiliser-decider.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://or3l-lab.github.io/en/articles/capter-fiabiliser-decider.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://or3l-lab.github.io/articles/capter-fiabiliser-decider.html"/>
   </url>
   <!-- articles:end -->
 </urlset>

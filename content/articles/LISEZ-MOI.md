@@ -34,6 +34,8 @@ Entre deux lignes `---`, en haut du fichier :
 | `title` | oui | titre de l'article |
 | `date` | oui | date de publication, au format `AAAA-MM-JJ` (classe le sommaire) |
 | `summary` | oui | résumé de 1 à 2 phrases (sommaire, accueil, aperçu de partage) |
+| `description` | non | description pour les moteurs de recherche, 70 à 160 caractères (par défaut : `summary`) |
+| `seo_title` | non | titre court pour l'onglet et les résultats de recherche, suivi de « — Or3L » (par défaut : `title`) |
 | `tags` | non | thèmes séparés par des virgules (filtres du sommaire) |
 | `type` | non | nature du texte : `Article`, `Réflexion`, `Idée`, `Retour d'expérience`, `Projet`… (affiché en tête de l'article et dans le sommaire ; « Article » par défaut) |
 | `updated` | non | date de mise à jour, `AAAA-MM-JJ` |
@@ -62,6 +64,8 @@ Entre deux lignes `---`, en haut du fichier :
 - À partir de **3 articles**, le dernier est mis en avant. À partir de **4 articles**, des filtres par thème et une recherche apparaissent.
 - Les trois derniers articles sont présentés sur l'**accueil**, dans la section « Articles ».
 - Le **plan du site** (`sitemap.xml`) et les aperçus de partage sont mis à jour.
+- Les **données structurées** (JSON-LD `BlogPosting`, `CollectionPage` et fil d'Ariane `BreadcrumbList`) sont générées pour chaque page.
+- Le script signale par une ligne `SEO :` tout titre de plus de 65 caractères ou toute description hors de 70 à 160 caractères : renseigner alors `seo_title` ou `description`.
 - Les pages générées portent un commentaire « ne pas modifier à la main » : toute modification manuelle serait écrasée à la prochaine génération. Modifier le fichier `.md`, puis relancer le script.
 
 ## Points d'attention

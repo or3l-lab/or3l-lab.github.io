@@ -2,6 +2,7 @@
 title: "The loop: capture, refine, decide"
 date: 2026-11-23
 summary: Capture signals from production and support services, make the data reliable, turn it into decisions: a loop where human expertise and AI drive performance.
+description: Capture signals from operations, make the data reliable and turn it into decisions: a loop where human expertise and AI drive performance.
 tags: Data, AI
 type: Approach
 related: en/projects/downtime-risk-monitoring.html | See it before it breaks

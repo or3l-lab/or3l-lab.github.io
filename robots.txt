@@ -1,4 +1,12 @@
+# Or3L - https://or3l-lab.github.io/
+# Tout le site est indexable ; seuls les sources et fichiers techniques sont exclus.
 User-agent: *
 Allow: /
+Disallow: /tools/
+Disallow: /content/
+Disallow: /LISEZ-MOI.md
+Disallow: /.htaccess
+Disallow: /web.config
+Disallow: /_headers
 
 Sitemap: https://or3l-lab.github.io/sitemap.xml

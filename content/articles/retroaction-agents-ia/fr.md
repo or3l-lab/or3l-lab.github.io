@@ -2,6 +2,7 @@
 title: "Agents IA : progresser grâce à la rétroaction"
 date: 2026-11-23
 summary: Un agent ne devient pas fiable parce qu'il enchaîne des actions. Il lui faut un objectif clair, des retours vérifiables, des limites et une place pour la décision humaine.
+description: Un agent IA ne devient pas fiable en enchaînant des actions : il lui faut un objectif clair, des retours vérifiables, des limites et une décision humaine.
 tags: IA, Agents
 type: Réflexion
 related: projets/equipe-agents-ia.html | Une équipe d'agents IA

@@ -2,6 +2,7 @@
 title: La boucle : capter, fiabiliser, décider
 date: 2026-11-23
 summary: Capter les signaux de la production et des services supports, fiabiliser la donnée, la transformer en décisions : une boucle où l'expertise humaine et l'IA font progresser la performance.
+description: Capter les signaux des métiers, fiabiliser la donnée, la transformer en décisions : une boucle où l'expertise humaine et l'IA font progresser la performance.
 tags: Données, IA
 type: Démarche
 related: projets/supervision-risque-arret.html | Voir avant que ça casse

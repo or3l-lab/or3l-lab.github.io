@@ -2,6 +2,7 @@
 title: "Deep learning and industrial experience: combining signals and expertise"
 date: 2026-11-23
 summary: From historical data to hypotheses for business experts: where deep learning could help industry, and what is needed to evaluate its limitations.
+seo_title: "Deep learning and industrial experience"
 tags: AI, Industry
 type: Reflection
 related: en/articles/capter-fiabiliser-decider.html | The loop: capture, refine, decide

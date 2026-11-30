@@ -2,6 +2,8 @@
 title: "Rétro-ingénierie industrielle : comprendre avant de modifier"
 date: 2026-11-23
 summary: Un équipement peut tourner des années avec une documentation incomplète ou périmée. Comment retrouver ce qu'il fait vraiment, le valider contre la mesure, puis décider : réparer, fiabiliser, adapter ou remplacer.
+seo_title: "Rétro-ingénierie industrielle : comprendre avant d'agir"
+description: Équipement mal documenté : retrouver ce qu'il fait vraiment, le valider par la mesure, puis décider de le réparer, le fiabiliser, l'adapter ou le remplacer.
 tags: Automatisme, Fiabilité
 type: Démarche
 image: assets/img/og/retro-ingenierie-industrielle.png
