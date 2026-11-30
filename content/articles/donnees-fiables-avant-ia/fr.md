@@ -2,6 +2,7 @@
 title: "Une IA utile commence par des données fiables"
 date: 2026-11-23
 summary: Avant de choisir un modèle, il faut comprendre, rapprocher et fiabiliser les données qui alimenteront les décisions. Voici une démarche concrète, du signal aux usages.
+description: Avant de choisir un modèle, comprendre, rapprocher et fiabiliser les données qui alimentent les décisions : une démarche concrète, du signal aux usages.
 tags: Données, IA
 type: Réflexion
 related: articles/capter-fiabiliser-decider.html | La boucle : capter, fiabiliser, décider

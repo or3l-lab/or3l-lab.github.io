@@ -2,6 +2,8 @@
 title: "Industrial reverse engineering: understand before you change"
 date: 2026-11-23
 summary: Equipment can run for years with incomplete or outdated documentation. How to find out what it really does, validate it against measurements, then decide: repair, make reliable, adapt or replace.
+seo_title: "Industrial reverse engineering: understand first"
+description: Poorly documented equipment: find out what it really does, validate it against measurements, then decide to repair, harden, adapt or replace it.
 tags: Automation, Reliability
 type: Approach
 image: assets/img/og/en-industrial-reverse-engineering.png

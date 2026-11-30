@@ -2,6 +2,8 @@
 title: "Deep learning et expérience industrielle : associer signaux et expertise"
 date: 2026-11-23
 summary: Des historiques aux hypothèses soumises aux métiers : ce que le deep learning pourrait apporter à l'industrie, et les conditions nécessaires pour en évaluer les limites.
+seo_title: "Deep learning et expérience industrielle"
+description: Des historiques aux hypothèses soumises aux métiers : ce que le deep learning peut apporter à l'industrie, et comment en évaluer les limites.
 tags: IA, Industrie
 type: Réflexion
 related: articles/capter-fiabiliser-decider.html | La boucle : capter, fiabiliser, décider

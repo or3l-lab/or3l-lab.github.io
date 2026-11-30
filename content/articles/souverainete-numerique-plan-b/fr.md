@@ -2,6 +2,7 @@
 title: "Souveraineté numérique : préparer son plan B"
 date: 2026-11-23
 summary: Maîtriser ses outils et ses données, c'est aussi savoir continuer quand un service devient indisponible. Une réflexion sur les dépendances, les sauvegardes et la reprise.
+description: Maîtriser ses outils et ses données, c'est aussi savoir continuer quand un service tombe : dépendances, sauvegardes et reprise pour préparer un plan B.
 tags: Souveraineté, Résilience
 type: Réflexion
 related: projets/assistante-ia-locale.html | Orélia, assistante personnelle souveraine

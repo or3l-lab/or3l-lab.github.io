@@ -30,6 +30,9 @@ SITE = 'https://or3l-lab.github.io'
 LINKEDIN = 'https://www.linkedin.com/in/aurelien-ramirez-58a476104/'
 GEN_MARK = '<!-- Page générée par tools/build_articles.py à partir de content/articles : ne pas modifier à la main. -->'
 M_START, M_END = '<!-- articles:start -->', '<!-- articles:end -->'
+PERSON_ID = SITE + '/#or3l'
+WEBSITE_ID = SITE + '/#site'
+TITLE_MAX, DESC_MIN, DESC_MAX = 65, 70, 160   # longueurs conseillées pour les moteurs de recherche
 TOOLBAR_MIN = 4      # filtres et recherche à partir de ce nombre d'articles
 FEATURE_MIN = 3      # carte « dernier article » en tête de la page Articles à partir de ce nombre
 WORDS_PER_MIN = 200
@@ -49,8 +52,8 @@ L = {
         'other': ('EN', 'en', 'English version'), 'motion': ('oui', 'non'),
         'back_top': 'Retour à la navigation', 'back_top_short': 'Navigation',
         'breadcrumb': "Fil d'Ariane", 'home_label': 'Accueil', 'articles': 'Articles', 'article': 'Article',
-        'idx_title': 'Articles — Or3L',
-        'idx_desc': "Mes articles, réflexions, idées et retours sur projets.",
+        'idx_title': 'Articles : industrie, données et IA — Or3L',
+        'idx_desc': "Articles et retours d'expérience sur l'informatique industrielle, l'automatisme, la fiabilité des données et l'IA appliquée aux métiers.",
         'idx_lede': "Mes articles, mes réflexions, mes idées et mes retours sur projets.",
         'back_home': "← Retour à l'accueil",
         'fig_head': "De l'idée à l'article", 'fig_small': 'format long',
@@ -78,8 +81,8 @@ L = {
         'other': ('FR', 'fr', 'Version française'), 'motion': ('on', 'off'),
         'back_top': 'Back to navigation', 'back_top_short': 'Navigation',
         'breadcrumb': 'Breadcrumb', 'home_label': 'Home', 'articles': 'Articles', 'article': 'Article',
-        'idx_title': 'Articles — Or3L',
-        'idx_desc': 'My articles, reflections, ideas and project write-ups.',
+        'idx_title': 'Articles: industry, data and AI — Or3L',
+        'idx_desc': 'Articles and lessons learned on industrial IT, automation, data reliability and AI applied to real-world operations.',
         'idx_lede': 'My articles, my reflections, my ideas and my project write-ups.',
         'back_home': '← Back to home',
         'fig_head': 'From idea to article', 'fig_small': 'long form',
@@ -163,7 +166,7 @@ def write_if_changed(path, text, written):
 class Article:
     def __init__(self, key, lang, path):
         self.key, self.lang, self.path = key, lang, path
-        self.title = self.summary = self.kind = self.image = ''
+        self.title = self.summary = self.description = self.seo_title = self.kind = self.image = ''
         self.date = self.updated = None
         self.tags, self.related, self.sections, self.figs = [], [], [], []
         self.draft = False
@@ -204,6 +207,8 @@ def load_article(key, lang, path):
     errors = []
     a.title = meta.get('title', '')
     a.summary = meta.get('summary', '')
+    a.description = meta.get('description', '') or a.summary
+    a.seo_title = meta.get('seo_title', '')
     for need in ('title', 'summary', 'date'):
         if not meta.get(need):
             errors.append('%s : le champ « %s » est obligatoire.' % (path, need))
@@ -483,6 +488,41 @@ def fig_svg():
     return ''.join(parts)
 
 
+def page_url(path):
+    """Adresse absolue d'une page ; « index.html » est réduit au dossier, comme les canoniques."""
+    if path == 'index.html' or path.endswith('/index.html'):
+        path = path[:-len('index.html')]
+    return '%s/%s' % (SITE, path)
+
+
+def ld_script(data):
+    return '  <script type="application/ld+json">%s</script>\n' % json.dumps(data, ensure_ascii=False).replace('</', '<\\/')
+
+
+def person_ref():
+    return {'@type': 'Person', '@id': PERSON_ID, 'name': 'Or3L', 'url': SITE + '/'}
+
+
+def breadcrumb_ld(items):
+    """items : [(libellé, chemin depuis la racine)]."""
+    return {'@type': 'BreadcrumbList', 'itemListElement': [
+        {'@type': 'ListItem', 'position': i + 1, 'name': name, 'item': page_url(path)} for i, (name, path) in enumerate(items)]}
+
+
+def seo_warnings(where, title, desc):
+    """Signale les titres et descriptions hors des longueurs conseillées (affichage tronqué dans les résultats)."""
+    out = []
+    if len(title) > TITLE_MAX:
+        out.append('%s : titre de %d caractères (max conseillé %d).' % (where, len(title), TITLE_MAX))
+    if not DESC_MIN <= len(desc) <= DESC_MAX:
+        out.append('%s : description de %d caractères (conseillé %d à %d).' % (where, len(desc), DESC_MIN, DESC_MAX))
+    return out
+
+
+def article_head_title(a):
+    return '%s — Or3L' % (a.seo_title or a.title)
+
+
 def head_html(lang, src, title, desc, canonical, alternates, og_type, og_image, og_alt, extra='', css_more=()):
     t = L[lang]
     alt = ''
@@ -624,12 +664,14 @@ def article_page(a, by_lang, lists):
     if a.updated:
         extra += '  <meta property="article:modified_time" content="%s">\n' % a.updated.isoformat()
     extra += ''.join('  <meta property="article:tag" content="%s">\n' % esc(tg) for tg in a.tags)
-    ld = {'@context': 'https://schema.org', '@type': 'BlogPosting', 'headline': a.title, 'description': a.summary,
-          'inLanguage': lang, 'datePublished': a.date.isoformat(), 'dateModified': (a.updated or a.date).isoformat(),
-          'mainEntityOfPage': canonical_url, 'image': '%s/%s' % (SITE, og_image),
-          'author': {'@type': 'Person', 'name': 'Or3L', 'url': SITE + '/'}, 'keywords': ', '.join(a.tags)}
-    extra += '  <script type="application/ld+json">%s</script>\n' % json.dumps(ld, ensure_ascii=False).replace('</', '<\\/')
-    out = head_html(lang, src, '%s — %s · Or3L' % (a.title, t['article']), a.summary, canonical, alternates_of(a, other),
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'BlogPosting', 'headline': a.title, 'description': a.description,
+         'inLanguage': lang, 'datePublished': a.date.isoformat(), 'dateModified': (a.updated or a.date).isoformat(),
+         'mainEntityOfPage': canonical_url, 'image': '%s/%s' % (SITE, og_image),
+         'author': person_ref(), 'publisher': person_ref(), 'isPartOf': {'@id': WEBSITE_ID}, 'keywords': ', '.join(a.tags)},
+        breadcrumb_ld([(t['home_label'], t['home']), (t['articles'], t['index']), (a.title, a.out)])]}
+    extra += ld_script(ld)
+    out = head_html(lang, src, article_head_title(a), a.description, canonical, alternates_of(a, other),
                     'article', og_image, a.title, extra, ['assets/css/art-figures.css'] if a.figs else ())
     out += '<body class="page-case page-article" data-page="case">\n' + header_html(lang, src, switch_to)
     n = len(a.sections)
@@ -743,7 +785,13 @@ def index_page(lang, lists):
     lst = lists[lang]
     other_lang = 'en' if lang == 'fr' else 'fr'
     alts = [('fr', L['fr']['index']), ('en', L['en']['index'])]
-    out = head_html(lang, src, t['idx_title'], t['idx_desc'], src, alts, 'website', default_og(lang), t['img_alt_default'])
+    ld = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'CollectionPage', 'name': t['idx_title'], 'description': t['idx_desc'], 'url': page_url(src),
+         'inLanguage': lang, 'isPartOf': {'@id': WEBSITE_ID}, 'author': person_ref(),
+         'mainEntity': {'@type': 'ItemList', 'itemListElement': [
+             {'@type': 'ListItem', 'position': i + 1, 'url': page_url(x.out), 'name': x.title} for i, x in enumerate(lst)]}},
+        breadcrumb_ld([(t['home_label'], t['home']), (t['articles'], src)])]}
+    out = head_html(lang, src, t['idx_title'], t['idx_desc'], src, alts, 'website', default_og(lang), t['img_alt_default'], ld_script(ld))
     out += '<body class="page-reading page-reading-articles" data-page="reading">\n' + header_html(lang, src, L[other_lang]['index'])
     plates = ''.join('<span class="fig-plate" style="--x:%s;--y:%s"><b>%s</b><span>%s</span></span>' % (x, y, esc(b), esc(s))
                      for (b, s), (x, y) in zip(t['plates'], [('4.4%', '26%'), ('28%', '57%'), ('54.7%', '86.5%')]))
@@ -877,6 +925,8 @@ def sitemap_block(by_lang, lists):
             s += '    <lastmod>%s</lastmod>\n' % lastmod
         for code, p in alts:
             s += '    <xhtml:link rel="alternate" hreflang="%s" href="%s/%s"/>\n' % (code, SITE, p)
+        if alts:
+            s += '    <xhtml:link rel="alternate" hreflang="x-default" href="%s/%s"/>\n' % (SITE, alts[0][1])
         return s + '  </url>'
 
     both = [('fr', L['fr']['index']), ('en', L['en']['index'])]
@@ -961,6 +1011,12 @@ def main():
         lists = {lang: sorted(by_lang[lang].values(), key=lambda x: (x.date, x.key), reverse=True) for lang in by_lang}
         for w in warnings:
             print('Attention :', w)
+        for lang in ('fr', 'en'):
+            for w in seo_warnings(L[lang]['index'], L[lang]['idx_title'], L[lang]['idx_desc']):
+                print('SEO :', w)
+            for a in lists[lang]:
+                for w in seo_warnings(str(a.path.relative_to(ROOT)), article_head_title(a), a.description):
+                    print('SEO :', w)
         for d in drafts:
             print('Brouillon ignoré :', d)
         print('Articles publiés : %d FR, %d EN' % (len(lists['fr']), len(lists['en'])))
